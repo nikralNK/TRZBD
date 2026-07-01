@@ -1,0 +1,19 @@
+# Build and IDE files
+**/bin/
+**/obj/
+**/.vs/
+*.user
+*.suo
+
+# Generated PDF/OCR intermediate files
+pdf_images/
+rendered_pages/
+pdf_*_preview.txt
+pdf_ocr_text.txt
+
+# Exported report data
+Отчет_ договоры с 03.09.1999 по 30.09.1999/
+
+# OS files
+Thumbs.db
+Desktop.ini
